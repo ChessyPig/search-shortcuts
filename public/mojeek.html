@@ -4,22 +4,40 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="theme-color" content="#1b1220" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#fbf6f3" media="(prefers-color-scheme: light)">
 <title>Mojeek shortcut</title>
 <link rel="stylesheet" href="/style.css">
 <link rel="search" type="application/opensearchdescription+xml" title="Mojeek" href="/mojeek.xml">
 </head>
 <body>
 <main>
-  <h1>Mojeek</h1>
-  <p class="lede">Visiting this page lets Edge offer Mojeek as a search engine.</p>
-  <p>Next, open the menu, then <strong>Settings</strong>, <strong>General</strong>, <strong>Select search engine</strong>, and choose Mojeek. Searches from the address bar use Mojeek's dark theme.</p>
-  <p>To check it works, search here. This goes to mojeek.com, not through this site.</p>
-  <form action="https://www.mojeek.com/search" method="get">
+  <p class="back"><a href="/">‹ All engines</a></p>
+  <header class="top">
+    <span class="badge big" aria-hidden="true">M</span>
+    <h1>Mojeek</h1>
+    <p class="lede">Visiting this page lets Edge offer Mojeek as a search engine.</p>
+  </header>
+
+  <section class="panel">
+    <h2>Now make it your default</h2>
+    <ol class="steps">
+      <li>Open the Edge menu, then <strong>Settings</strong>.</li>
+      <li>Tap <strong>General</strong>, then <strong>Select search engine</strong>.</li>
+      <li>Choose <strong>Mojeek</strong>.</li>
+    </ol>
+    <p class="note">Searches from the address bar use Mojeek's dark theme.</p>
+  </section>
+
+  <section>
+    <h2>Try it</h2>
+  <form class="try" action="https://www.mojeek.com/search" method="get">
     <input type="hidden" name="theme" value="dark">
     <input type="search" name="q" placeholder="Search Mojeek" aria-label="Search Mojeek">
     <button type="submit">Search</button>
   </form>
-  <p><a href="/">Back to all engines</a></p>
+    <p class="small">This goes to mojeek.com, not through this site.</p>
+  </section>
 </main>
 </body>
 </html>

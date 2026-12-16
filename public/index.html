@@ -4,39 +4,76 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="theme-color" content="#1b1220" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#fbf6f3" media="(prefers-color-scheme: light)">
 <title>Search engine shortcuts</title>
 <link rel="stylesheet" href="/style.css">
 </head>
 <body>
 <main>
-  <h1>Search engine shortcuts</h1>
-  <p class="lede">Lets you pick an independent or European search engine as your default in Edge for Android, which only offers a short fixed list.</p>
+  <header class="top">
+    <h1>Search engine shortcuts</h1>
+    <p class="lede">Make an independent or European search engine your default in Edge for Android. Pick one:</p>
+  </header>
 
-  <h2>How it works</h2>
-  <p>Edge adds a search engine to its list when it visits a site that publishes a search descriptor (an OpenSearch file). Each page below publishes one for a single engine. Visit the page once, then choose the engine in Edge's settings.</p>
-
-  <h2>To set one up</h2>
-  <ol>
-    <li>Open one of the engine pages below in Edge.</li>
-    <li>Go to the menu, then <strong>Settings</strong>, <strong>General</strong>, <strong>Select search engine</strong>.</li>
-    <li>Choose the engine you just visited.</li>
-  </ol>
-
-  <h2>Engines</h2>
-  <ul class="cards">
-    <li class="card">
-      <a class="name" href="/qwant.html">Qwant</a>
-      <p>French, based in Paris. Its AI chat is on by default and can be turned off in its settings.</p>
+  <ul class="engines">
+    <li>
+      <a class="engine" href="/qwant.html">
+        <span class="badge" aria-hidden="true">Q</span>
+        <span class="info">
+          <span class="name">Qwant</span>
+          <span class="where">Paris, France</span>
+        </span>
+        <span class="go" aria-hidden="true">›</span>
+      </a>
     </li>
-    <li class="card">
-      <a class="name" href="/mojeek.html">Mojeek</a>
-      <p>British, based in Brighton, with its own crawler and index. AI summaries are off by default. Searches from the address bar use the dark theme.</p>
+    <li>
+      <a class="engine" href="/mojeek.html">
+        <span class="badge" aria-hidden="true">M</span>
+        <span class="info">
+          <span class="name">Mojeek</span>
+          <span class="where">Brighton, UK</span>
+        </span>
+        <span class="go" aria-hidden="true">›</span>
+      </a>
     </li>
-    <li class="card">
-      <a class="name" href="/ecosia.html">Ecosia</a>
-      <p>German, based in Berlin. AI Overviews can be switched off with the "AI-free searching" setting.</p>
+    <li>
+      <a class="engine" href="/ecosia.html">
+        <span class="badge" aria-hidden="true">E</span>
+        <span class="info">
+          <span class="name">Ecosia</span>
+          <span class="where">Berlin, Germany</span>
+        </span>
+        <span class="go" aria-hidden="true">›</span>
+      </a>
     </li>
   </ul>
+
+  <section class="panel">
+    <h2>To set one up</h2>
+    <ol class="steps">
+      <li>Open one of the engine pages above in Edge.</li>
+      <li>Go to the menu, then <strong>Settings</strong>, <strong>General</strong>, <strong>Select search engine</strong>.</li>
+      <li>Choose the engine you just visited.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>About the engines</h2>
+    <dl class="notes">
+      <dt>Qwant</dt>
+      <dd>French, based in Paris. Its AI chat is on by default and can be turned off in its settings.</dd>
+      <dt>Mojeek</dt>
+      <dd>British, based in Brighton, with its own crawler and index. AI summaries are off by default. Searches from the address bar use the dark theme.</dd>
+      <dt>Ecosia</dt>
+      <dd>German, based in Berlin. AI Overviews can be switched off with the "AI-free searching" setting.</dd>
+    </dl>
+  </section>
+
+  <section>
+    <h2>How it works</h2>
+    <p>Edge for Android only offers a short fixed list of search engines. It adds one to that list when it visits a site that publishes a search descriptor (an OpenSearch file). Each engine page here publishes one for a single engine, so visiting it once is enough.</p>
+  </section>
 
   <p class="small">Searches go straight from your browser to the engine you choose. This site only serves the descriptor files and never sees your queries. It is not affiliated with Qwant, Mojeek or Ecosia. Only tested in Edge for Android.</p>
 </main>
