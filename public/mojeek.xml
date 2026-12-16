@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/">
+  <ShortName>Mojeek</ShortName>
+  <Description>Search Mojeek</Description>
+  <InputEncoding>UTF-8</InputEncoding>
+  <Url type="text/html" method="get" template="https://www.mojeek.com/search?q={searchTerms}&amp;theme=dark"/>
+  <moz:SearchForm xmlns:moz="http://www.mozilla.org/2006/browser/search/">https://www.mojeek.com/</moz:SearchForm>
+</OpenSearchDescription>
