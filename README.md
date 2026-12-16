@@ -1,6 +1,6 @@
 # Search engine shortcuts
 
-A small static site that lets Edge for Android offer Qwant, Mojeek or Ecosia
+A small static website that lets Edge for Android offer Qwant, Mojeek or Ecosia
 as its default search engine. Each engine page links an OpenSearch descriptor
 (`public/*.xml`); visiting the page once makes Edge list that engine.
 
